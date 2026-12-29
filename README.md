@@ -64,7 +64,7 @@ Edit the configuration block at the top of `sync_note.py`:
 
 | Variable              | Description                                     | Default                        |
 |-----------------------|-------------------------------------------------|--------------------------------|
-| `OBSIDIAN_VAULT_PATH` | Root directory of your Markdown notes           | `/Users/max/Downloads/Linux`   |
+| `OBSIDIAN_VAULT_PATH` | Root directory of your Markdown notes           | `/Users/mac/Downloads/Sample`   |
 | `API_BASE_URL`        | OpenAI-compatible API base URL                  | `http://192.168.1.10:8000/v1`  |
 | `API_KEY`             | API key for the endpoint                        | `api_key`                     |
 | `MODEL_NAME`          | Model name to request                           | `gemma-4-12B`                  |
